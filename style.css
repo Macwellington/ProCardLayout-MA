@@ -1,0 +1,178 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f1ea;
+    color: #222;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px lightgray;
+}
+
+header {
+    background-color: #1137f2;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+nav {
+    background-color: #222;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.main-layout {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+article {
+    flex: 3;
+}
+
+aside {
+    flex: 1;
+}
+
+.content-box {
+    background-color: #f8f5ef;
+    border: 1px solid #d7cfc2;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.aside-box {
+    background-color: #f2e7d5;
+    border: 1px solid #d3b88c;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.aside-box h3 {
+    margin-top: 0;
+}
+
+.aside-box ul {
+    padding-left: 20px;
+}
+
+.aside-box a {
+    color: #8b1e1e;
+    text-decoration: none;
+}
+
+.aside-box a:hover {
+    text-decoration: underline;
+}
+
+.card-area {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    background-color: #f8f5ef;
+    border: 1px solid #d7cfc2;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.flip-card {
+    background-color: transparent;
+    width: 220px;
+    height: 300px;
+    perspective: 1000px;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.7s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 8px lightgray;
+}
+
+.flip-card-front {
+    background-color: white;
+    text-align: center;
+}
+
+.flip-card-front img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.flip-card-front h3 {
+    margin: 10px 0;
+}
+
+.flip-card-back {
+    background-color: #1137f2;
+    color: white;
+    transform: rotateY(180deg);
+    padding: 18px;
+    box-sizing: border-box;
+}
+
+.flip-card-back h3 {
+    margin-top: 0;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 900px) {
+    .main-layout {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px 10px;
+    }
+}
